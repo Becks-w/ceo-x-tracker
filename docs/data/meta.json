@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-10T13:03:11+08:00",
+  "generated_at_sgt": "2026-12-10 13:03:11 SGT (UTC+8)",
+  "list_name": "2026 Fortune 1000（Fortune 2026 美国收入排名，含第 501–1000 名）",
+  "list_year": 2026,
+  "list_source": "https://fortune.com/ranking/fortune500/2026",
+  "screen_collected_at": "2026-12-10T12:16:10+08:00",
+  "company_count": 1000,
+  "qualifier_count": 22,
+  "near_miss_count": 16,
+  "latest_snapshot": "2026-12-10",
+  "latest_snapshot_collected_at": "2026-12-10T12:16:10+08:00",
+  "latest_snapshot_source": "fxtwitter",
+  "snapshot_count": 1,
+  "thresholds": {
+    "min_followers": 200000,
+    "min_weekly_original_quote": 1.0,
+    "window_days": 90,
+    "borderline_follower_floor": 180000,
+    "borderline_weekly_ratio": 0.75,
+    "follower_jump_abs": 10000,
+    "follower_jump_pct": 0.05
+  }
+}

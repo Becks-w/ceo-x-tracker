@@ -1,0 +1,9 @@
+{
+  "min_followers": 200000,
+  "min_weekly_original_quote": 1.0,
+  "window_days": 90,
+  "borderline_follower_floor": 180000,
+  "borderline_weekly_ratio": 0.75,
+  "follower_jump_abs": 10000,
+  "follower_jump_pct": 0.05
+}

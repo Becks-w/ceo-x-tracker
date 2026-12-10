@@ -1,0 +1,334 @@
+{
+  "description": "每日刷新的 X 账号。含达标、临界、接近门槛，以及粉丝≥5万或周均≥1的已核实个人号。没有个人号的公司只留在 data/screen.json。",
+  "accounts": [
+    {
+      "handle": "ajassy",
+      "ceo": "Andrew R. Jassy",
+      "company": "Amazon",
+      "ticker": "AMZN",
+      "rank": 1
+    },
+    {
+      "handle": "johnternus",
+      "ceo": "John Ternus",
+      "company": "Apple",
+      "ticker": "AAPL",
+      "rank": 4
+    },
+    {
+      "handle": "sundarpichai",
+      "ceo": "Sundar Pichai",
+      "company": "Alphabet",
+      "ticker": "GOOGL",
+      "rank": 5
+    },
+    {
+      "handle": "satyanadella",
+      "ceo": "Satya Nadella",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "rank": 11
+    },
+    {
+      "handle": "JamieDimon",
+      "ceo": "James Dimon",
+      "company": "JPMorgan Chase",
+      "ticker": "JPM",
+      "rank": 12
+    },
+    {
+      "handle": "JensenHuang",
+      "ceo": "Jensen Huang",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "rank": 16
+    },
+    {
+      "handle": "finkd",
+      "ceo": "Mark Zuckerberg",
+      "company": "Meta Platforms",
+      "ticker": "META",
+      "rank": 17
+    },
+    {
+      "handle": "jimfarley98",
+      "ceo": "James D. Farley Jr.",
+      "company": "Ford Motor",
+      "ticker": "F",
+      "rank": 22
+    },
+    {
+      "handle": "mtbarra",
+      "ceo": "Mary T. Barra",
+      "company": "General Motors",
+      "ticker": "GM",
+      "rank": 23
+    },
+    {
+      "handle": "CharlesWScharf",
+      "ceo": "Charles W. Scharf",
+      "company": "Wells Fargo",
+      "ticker": "WFC",
+      "rank": 38
+    },
+    {
+      "handle": "MichaelDell",
+      "ceo": "Michael S. Dell",
+      "company": "Dell Technologies",
+      "ticker": "DELL",
+      "rank": 41
+    },
+    {
+      "handle": "elonmusk",
+      "ceo": "Elon R. Musk",
+      "company": "Tesla",
+      "ticker": "TSLA",
+      "rank": 43
+    },
+    {
+      "handle": "JoshDAmaro",
+      "ceo": "Josh D’Amaro",
+      "company": "Walt Disney",
+      "ticker": "DIS",
+      "rank": 44
+    },
+    {
+      "handle": "ArvindKrishna",
+      "ceo": "Arvind Krishna",
+      "company": "International Business Machines",
+      "ticker": "IBM",
+      "rank": 66
+    },
+    {
+      "handle": "AlbertBourla",
+      "ceo": "Albert Bourla",
+      "company": "Pfizer",
+      "ticker": "PFE",
+      "rank": 73
+    },
+    {
+      "handle": "novogratz",
+      "ceo": "Michael Novogratz",
+      "company": "Galaxy Digital",
+      "ticker": "GLXY",
+      "rank": 76
+    },
+    {
+      "handle": "ChuckRobbins",
+      "ceo": "Charles H. Robbins",
+      "company": "Cisco Systems",
+      "ticker": "CSCO",
+      "rank": 83
+    },
+    {
+      "handle": "dkhos",
+      "ceo": "Dara Khosrowshahi",
+      "company": "Uber Technologies",
+      "ticker": "UBER",
+      "rank": 92
+    },
+    {
+      "handle": "cristianoamon",
+      "ceo": "Cristiano R. Amon",
+      "company": "Qualcomm",
+      "ticker": "QCOM",
+      "rank": 108
+    },
+    {
+      "handle": "Benioff",
+      "ceo": "Marc R. Benioff",
+      "company": "Salesforce",
+      "ticker": "CRM",
+      "rank": 114
+    },
+    {
+      "handle": "LisaSu",
+      "ceo": "Lisa T. Su",
+      "company": "Advanced Micro Devices",
+      "ticker": "AMD",
+      "rank": 131
+    },
+    {
+      "handle": "AntonioNeri_HPE",
+      "ceo": "Antonio F. Neri",
+      "company": "Hewlett Packard Enterprise",
+      "ticker": "HPE",
+      "rank": 133
+    },
+    {
+      "handle": "Michael_Rapino",
+      "ceo": "Michael Rapino",
+      "company": "Live Nation Entertainment",
+      "ticker": "LYV",
+      "rank": 180
+    },
+    {
+      "handle": "jack",
+      "ceo": "Jack Dorsey",
+      "company": "Block",
+      "ticker": "XYZ",
+      "rank": 191
+    },
+    {
+      "handle": "t_xu",
+      "ceo": "Tony Xu",
+      "company": "DoorDash",
+      "ticker": "DASH",
+      "rank": 329
+    },
+    {
+      "handle": "BillRMcDermott",
+      "ceo": "William R. Mcdermott",
+      "company": "ServiceNow",
+      "ticker": "NOW",
+      "rank": 333
+    },
+    {
+      "handle": "bchesky",
+      "ceo": "Brian Chesky",
+      "company": "Airbnb",
+      "ticker": "ABNB",
+      "rank": 357
+    },
+    {
+      "handle": "nikesharora",
+      "ceo": "Nikesh Arora",
+      "company": "Palo Alto Networks",
+      "ticker": "PANW",
+      "rank": 437
+    },
+    {
+      "handle": "brian_armstrong",
+      "ceo": "Brian Armstrong",
+      "company": "Coinbase Global",
+      "ticker": "COIN",
+      "rank": 520
+    },
+    {
+      "handle": "RobReffkin",
+      "ceo": "Robert L. Reffkin",
+      "company": "Compass",
+      "ticker": "COMP",
+      "rank": 533
+    },
+    {
+      "handle": "rkyncl",
+      "ceo": "Robert Kyncl",
+      "company": "Warner Music Group",
+      "ticker": "WMG",
+      "rank": 548
+    },
+    {
+      "handle": "evanspiegel",
+      "ceo": "Evan Spiegel",
+      "company": "Snap",
+      "ticker": "SNAP",
+      "rank": 600
+    },
+    {
+      "handle": "RJScaringe",
+      "ceo": "Robert J. Scaringe",
+      "company": "Rivian Automotive",
+      "ticker": "RIVN",
+      "rank": 634
+    },
+    {
+      "handle": "mcannonbrookes",
+      "ceo": "Michael Cannon-Brookes",
+      "company": "Atlassian",
+      "ticker": "TEAM",
+      "rank": 656
+    },
+    {
+      "handle": "DavidBaszucki",
+      "ceo": "David Baszucki",
+      "company": "Roblox",
+      "ticker": "RBLX",
+      "rank": 684
+    },
+    {
+      "handle": "ericsyuan",
+      "ceo": "Eric S. Yuan",
+      "company": "Zoom Communications",
+      "ticker": "ZM",
+      "rank": 686
+    },
+    {
+      "handle": "CEOAdam",
+      "ceo": "Adam M. Aron",
+      "company": "AMC Entertainment Holdings",
+      "ticker": "AMC",
+      "rank": 687
+    },
+    {
+      "handle": "dalegre",
+      "ceo": "Daniel I. Alegre",
+      "company": "TelevisaUnivision",
+      "ticker": null,
+      "rank": 688
+    },
+    {
+      "handle": "George_Kurtz",
+      "ceo": "George R. Kurtz",
+      "company": "CrowdStrike Holdings",
+      "ticker": "CRWD",
+      "rank": 691
+    },
+    {
+      "handle": "anthonynoto",
+      "ceo": "Anthony J. Noto",
+      "company": "SoFi Technologies",
+      "ticker": "SOFI",
+      "rank": 697
+    },
+    {
+      "handle": "vladtenev",
+      "ceo": "Vladimir Tenev",
+      "company": "Robinhood Markets",
+      "ticker": "HOOD",
+      "rank": 734
+    },
+    {
+      "handle": "ryancohen",
+      "ceo": "Ryan Cohen",
+      "company": "GameStop",
+      "ticker": "GME",
+      "rank": 835
+    },
+    {
+      "handle": "spencerrascoff",
+      "ceo": "Spencer Rascoff",
+      "company": "Match Group",
+      "ticker": "MTCH",
+      "rank": 846
+    },
+    {
+      "handle": "mlevchin",
+      "ceo": "Max Levchin",
+      "company": "Affirm Holdings",
+      "ticker": "AFRM",
+      "rank": 884
+    },
+    {
+      "handle": "peter_orszag",
+      "ceo": "Peter R. Orszag",
+      "company": "Lazard",
+      "ticker": "LAZ",
+      "rank": 896
+    },
+    {
+      "handle": "toddmckinnon",
+      "ceo": "Todd McKinnon",
+      "company": "Okta",
+      "ticker": "OKTA",
+      "rank": 948
+    },
+    {
+      "handle": "jerallaire",
+      "ceo": "Jeremy D. Allaire",
+      "company": "Circle Internet Group",
+      "ticker": "CRCL",
+      "rank": 982
+    }
+  ]
+}
